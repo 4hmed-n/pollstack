@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main>
@@ -29,7 +31,7 @@ export default function Home() {
           gap: '16px',
           flexWrap: 'wrap',
         }}>
-          <a href="/surveys" style={{
+          <Link href="/surveys" style={{
             background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
             color: 'white',
             padding: '12px 24px',
@@ -39,8 +41,8 @@ export default function Home() {
             fontSize: '14px',
             transition: 'all 0.2s',
             boxShadow: '0 4px 12px rgba(102, 126, 234, 0.4)',
-          }}>View Surveys</a>
-          <a href="/new" style={{
+          }}>View Surveys</Link>
+          <Link href="/new" style={{
             background: 'white',
             color: '#667eea',
             padding: '12px 24px',
@@ -50,7 +52,7 @@ export default function Home() {
             fontSize: '14px',
             border: '2px solid #667eea',
             transition: 'all 0.2s',
-          }}>Create Survey</a>
+          }}>Create Survey</Link>
         </nav>
       </div>
       <style>{`

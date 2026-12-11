@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { createSurvey, type Question } from "@/lib/store";
 
 export default function NewSurvey() {
@@ -46,6 +47,7 @@ export default function NewSurvey() {
 
   return (
     <main>
+      <Link href="/" style={{ display: "inline-block", marginBottom: "16px", color: "#667eea", textDecoration: "none", fontSize: "14px" }}>← Back to home</Link>
       <h1>New Survey</h1>
 
       {error && (

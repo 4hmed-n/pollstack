@@ -2,6 +2,7 @@
 
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import Link from "next/link";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { getSurvey, getResponses, type Survey, type Response } from "@/lib/store";
 
@@ -31,6 +32,7 @@ function ResultsContent() {
 
   return (
     <main>
+      <Link href="/surveys" style={{ display: "inline-block", marginBottom: "16px", color: "#667eea", textDecoration: "none", fontSize: "14px" }}>← Back to surveys</Link>
       <h1>{survey.title} - Results</h1>
       <p>{responses.length} responses</p>
 
