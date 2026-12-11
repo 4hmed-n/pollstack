@@ -31,7 +31,13 @@ npm run dev
 
 1. Create a survey at /new
 2. Share the survey link
-3. View results at /surveys/[id]
+3. View results at /surveys/view?id=[id]
+
+## Live Demo
+
+https://4hmed-n.github.io/pollstack/
+
+Note: Data is stored in localStorage, so surveys are per-browser.
 
 ## License
 
